@@ -1,0 +1,6 @@
+-- tupla: função que devolve dois resultados
+-- Resultado esperado: Pair (Num 4) (Pair (Num 9) (Num 13))
+let minmax = \p : (Int, Int) ->
+               if fst p < snd p then p else (snd p, fst p) in
+let r = minmax (9, 4) in
+  (fst r, (snd r, fst r + snd r))

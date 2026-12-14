@@ -1,0 +1,5 @@
+-- let
+-- Resultado esperado: Num 13
+let dobro = \x : Int -> x + x in
+let y = 7 in
+  dobro y - 1

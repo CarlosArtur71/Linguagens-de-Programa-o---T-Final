@@ -1,0 +1,5 @@
+-- tupla como argumento de função
+-- Resultado esperado: Num 42
+let curry = \f : ((Int, Int) -> Int) -> \a : Int -> \b : Int -> f (a, b) in
+let somaPar = \p : (Int, Int) -> fst p + snd p in
+  curry somaPar 10 32

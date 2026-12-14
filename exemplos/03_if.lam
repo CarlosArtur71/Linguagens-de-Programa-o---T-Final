@@ -1,0 +1,3 @@
+-- if
+-- Resultado esperado: Num 100
+if 10 >= 2 * 5 then 100 else 0

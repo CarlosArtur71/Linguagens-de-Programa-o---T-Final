@@ -1,0 +1,3 @@
+-- erro de tipo: fst só aceita tupla
+-- Resultado esperado: Type error: Erro: fst exige uma tupla. Recebido: TInt
+fst 10

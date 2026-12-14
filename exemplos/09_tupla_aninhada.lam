@@ -1,0 +1,7 @@
+-- tuplas aninhadas e tupla de funções
+-- Resultado esperado: Num 76
+let ops = (\x : Int -> x + 1, \x : Int -> x * 10) in
+let t   = (5, (true, 7)) in
+  if fst (snd t)
+    then (fst ops) (fst t) + (snd ops) (snd (snd t))
+    else 0

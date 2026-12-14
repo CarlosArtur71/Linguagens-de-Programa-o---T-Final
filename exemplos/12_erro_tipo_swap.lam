@@ -1,0 +1,4 @@
+-- erro de tipo: par com a ordem trocada
+-- Resultado esperado: Type error: Tipo de argumento incorreto. Esperado: TPair TInt TBool Recebido: TPair TBool TInt
+let swap = \p : (Int, Bool) -> (snd p, fst p) in
+  swap (true, 42)

@@ -1,0 +1,3 @@
+-- aritmética e precedência
+-- Resultado esperado: Num 27
+(10 - 4) * 2 + 3 * 5

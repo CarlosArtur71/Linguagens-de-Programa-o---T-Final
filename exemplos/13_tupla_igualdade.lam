@@ -1,0 +1,5 @@
+-- == comparando tuplas
+-- Resultado esperado: Boolean True
+let a = (1 + 1, true) in
+let b = (2, not false) in
+  a == b

@@ -1,0 +1,4 @@
+-- tupla com tipos diferentes, fst e snd
+-- Resultado esperado: Pair (Boolean False) (Num 3)
+let p = (1 + 2, 3 > 4) in
+  (snd p, fst p)
