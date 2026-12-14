@@ -1,6 +1,6 @@
 # Trabalho Final de LP 2026-2: Tuplas
 
-Grupo: (nomes dos integrantes)
+Aluno: Carlos Artur
 
 Interpretador do cálculo lambda tipado feito em aula, com tudo o que vimos
 (aritmética, booleanos, relacionais, if, lambda, let) e a funcionalidade nova:
